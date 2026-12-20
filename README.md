@@ -3,5 +3,4 @@
 
 ## Orders
 
-A
- order has one or more products.
+An order has one or more products.
