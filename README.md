@@ -1,5 +1,5 @@
 # Shop notes
-- Products have a name and a price.
+- Products have a name and a price in euros.
 
 ## Orders
 
