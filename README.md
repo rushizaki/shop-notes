@@ -3,3 +3,7 @@
 
 ## Orders
 An order has one or more products.
+
+##Payments
+
+A payment belongs to one order.
